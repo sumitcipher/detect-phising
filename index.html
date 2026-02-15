@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PhishGuard: Detect Phishing Texts & Emails</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <i class="fas fa-shield-alt"></i>
+            <h1>PhishGuard</h1>
+            <p>Spot phishing scams in texts and emails before they hook you!</p>
+            <button id="dark-mode-toggle"><i class="fas fa-moon"></i> Dark Mode</button>
+        </div>
+    </header>
+    
+    <section id="intro" class="fade-in">
+        <h2><i class="fas fa-info-circle"></i> What is Phishing?</h2>
+        <p>Phishing is a sneaky cyber attack where scammers pretend to be trustworthy (like your bank) to steal info via texts or emails. Stay vigilant!</p>
+    </section>
+    
+    <section id="signs" class="fade-in">
+        <h2><i class="fas fa-exclamation-triangle"></i> Common Signs of Phishing</h2>
+        <div class="signs-grid">
+            <div class="sign-card">
+                <i class="fas fa-clock"></i>
+                <h3>Urgent Language</h3>
+                <p>Messages like "Act now or lose access!"</p>
+            </div>
+            <div class="sign-card">
+                <i class="fas fa-link"></i>
+                <h3>Suspicious Links</h3>
+                <p>URLs that don't match the sender (hover to check).</p>
+            </div>
+            <div class="sign-card">
+                <i class="fas fa-user-secret"></i>
+                <h3>Generic Greetings</h3>
+                <p>"Dear Customer" instead of your name.</p>
+            </div>
+            <div class="sign-card">
+                <i class="fas fa-key"></i>
+                <h3>Requests for Info</h3>
+                <p>Asking for passwords or payment details.</p>
+            </div>
+            <div class="sign-card">
+                <i class="fas fa-paperclip"></i>
+                <h3>Unexpected Attachments</h3>
+                <p>Files that could hide malware.</p>
+            </div>
+        </div>
+    </section>
+    
+    <section id="tips" class="fade-in">
+        <h2><i class="fas fa-lightbulb"></i> Tips to Protect Yourself</h2>
+        <ul>
+            <li>Verify senders directly (call your bank).</li>
+            <li>Enable two-factor authentication (2FA).</li>
+            <li>Use antivirus with phishing filters.</li>
+            <li>Report scams to the FTC or your provider.</li>
+        </ul>
+    </section>
+    
+    <section id="detector" class="fade-in">
+        <h2><i class="fas fa-search"></i> Phishing Detector Tool</h2>
+        <p>Paste a text or email below to scan for phishing signs. (Note: This is a basic tool—always verify manually!)</p>
+        <textarea id="input-text" placeholder="Paste your suspicious text or email here..."></textarea>
+        <button id="scan-btn"><i class="fas fa-play"></i> Scan Now</button>
+        <div id="result" class="result-box"></div>
+    </section>
+    
+    <section id="quiz" class="fade-in">
+        <h2><i class="fas fa-brain"></i> Test Your Knowledge</h2>
+        <div id="question-container">
+            <p id="question">Question will appear here.</p>
+            <div id="options"></div>
+            <button id="next-btn">Next</button>
+        </div>
+        <p id="result-quiz"></p>
+    </section>
+    
+    <footer>
+        <p>&copy; 2023 PhishGuard. Stay safe online! <i class="fas fa-heart"></i></p>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
